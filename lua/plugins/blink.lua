@@ -4,7 +4,7 @@ vim.pack.add {
 	'https://github.com/saghen/blink.cmp',
 }
 local cmp = require('blink.cmp')
-cmp.build():wait(60000)
+cmp.build():pwait(60000)
 
 cmp.setup {
 	-- See :h blink-cmp-config-keymap for defining your own keymap

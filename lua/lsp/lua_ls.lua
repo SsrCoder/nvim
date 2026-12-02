@@ -1,5 +1,6 @@
 -- Install: 
 --		MacOS: `brew install lua-language-server`
+--		Windows: `winget install lua-language-server`
 
 vim.lsp.config('lua_ls', {
 	settings = {

@@ -13,6 +13,7 @@ require "lsp.gopls"
 require "lsp.rust_analyzer"
 require "lsp.jsonnet_ls"
 require "lsp.yamlls"
+require "lsp.vtsls"
 require "plugins.mini_icons"
 require "plugins.lspconfig"
 require "plugins.autopairs"
@@ -28,8 +29,8 @@ require "plugins.mini_surround"
 require "plugins.todo-comments"
 require "plugins.trouble"
 require "plugins.which-key"
-require "plugins.obsidian"
+-- require "plugins.obsidian"
 
 -- test
 vim.api.nvim_create_user_command('Reload', ':restart', {})
-vim.api.nvim_create_user_command('PluginsUpdate', function() vim.pack.update() end, {})
+vim.api.nvim_create_user_command('PluginsUpdate', function() vim.pack.update({ force = true }) end, {})
